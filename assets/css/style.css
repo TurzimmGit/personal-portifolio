@@ -100,7 +100,7 @@ body{
   background-color: #0a0a0a;
 }
 
-/* Home Section / Seção Home */
+/* Hero Section / Seção Hero */
 
 section#home{
   padding: 96px 0px;
@@ -186,6 +186,103 @@ a#view-projects:hover{
    height: auto;
 }
 
+/* Contact Section / Seção de Contato */
+
+section#contact-me{
+  padding: 96px 0px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+div#contact-me-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    margin: 0 auto;
+    padding: 0 24px;
+    max-width: 1536px;
+    align-items: flex-start;
+}
+
+div#contact-texts{
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 671px;
+  width: 100%;
+}
+div#contact-me-text{
+  color: #d4d4d4;
+  font-size: 12px;
+  letter-spacing: 3px;
+  line-height: 16px;
+}
+
+#h2-contact{
+  color: #fafafa;
+  font-size: 2.25rem;
+  line-height: 40px;
+  letter-spacing: -0.4px;
+  font-weight: 500;
+}
+
+div#contact-links{
+  width: 100%;
+  background-color: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 48px;
+  border-radius: 1rem;
+  max-width: 769px;
+}
+
+div#nav-contact-links{
+  gap:3rem;
+  display: flex;
+  flex-direction: column;
+}
+a.contacts-anchors{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.5rem;
+  row-gap: 0.25rem;
+  max-width: 293px;
+}
+
+h3.h3-contact-links{
+  color: #fafafa;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+p#contact-subtitle{
+  color: #d4d4d4;
+  text-align: left;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+span.span-contact-links{
+  color: #d4d4d4;
+  text-decoration: underline;
+  font-size: 16px;
+  line-height: 24px;
+  grid-column: 2;
+}
+
+span.span-contact-links:hover{
+  color: #e5e5e5;
+}
+
+svg#phone-icon{
+  color: #fafafa;
+}
+
+svg#mail-icon{
+  color: #fafafa;
+}
+
+svg#pin-icon{
+  color: #fafafa;
+}
 
 /* Footer / Rodapé */
 
@@ -244,7 +341,6 @@ div#footer-social-icons{
   gap: 1rem; 
   justify-self: end;
   color: #ffffff;
-  
 }
 
 div#footer-social-icons a{
