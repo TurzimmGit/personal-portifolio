@@ -30,8 +30,8 @@ header{
 
 nav{
   margin: 0;
-  padding: 0;
-
+  position: relative;
+  padding-block: 1rem;
 }
 
 div#nav_box{
@@ -41,10 +41,10 @@ div#nav_box{
   position: relative;
   align-items: center;
   justify-content:space-between;
-  max-width: 1530px;
-  margin: 0 auto;
-  padding: 10px 24px;
- 
+  max-width: 96rem;
+  margin: auto;
+  padding: 0px 24px;
+ z-index: 50;
 }
 
 div#logo-header{
@@ -64,7 +64,9 @@ div#links_nav{
   align-items: center;
   background-color: transparent;
   border-radius: 0.5rem;
-  padding: 8px 16px;
+
+  justify-content: flex-end;
+  width: 100%;
 }
 
 .header-logo{
@@ -73,7 +75,7 @@ div#links_nav{
 }
 
 .btn-contact{
-  margin-left: 1rem;
+  
   padding: 5px 10px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   background-color: #505050;
@@ -335,6 +337,86 @@ svg#mail-icon{
 
 svg#pin-icon{
   color: #fafafa;
+}
+
+/* FAQ Section / Seção FAQ */
+
+section#faq{
+  padding: 96px 0px;
+}
+
+div.container{
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  margin: 0 auto;
+  padding: 0 24px;
+  max-width: 1536px;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+div.faq-header{
+  flex-direction: row;
+  display: flex;
+  max-width: 1488px;
+  width: 100%;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+div.faq-h2-div{
+  flex-direction: column;
+  display: flex;
+  max-width: 576px;
+  height: auto;
+  gap: 1.25rem;
+  width: 100%;
+  align-items: flex-start;
+}
+
+h2.h2-faq{
+  color: #fafafa;
+  font-size: 36px;
+  line-height: 2.25rem;
+  letter-spacing: -0.4px;
+  font-weight: 500;
+}
+
+p.p-faq-header{
+  font-size: 16px;
+  line-height: normal;
+  letter-spacing: 0px;
+  color: #d4d4d4;
+}
+
+div.faq-content{
+  display: grid;
+  max-width: 1488px;
+  width: 100%;
+  column-gap: 1.25rem;
+  row-gap: 1.25rem;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+
+}
+div.question-answer{
+  max-width: 732px;
+  width: 100%;
+  gap: 0.25rem;
+}
+h3.h3-question{
+  font-size: 16px;
+  line-height: 3rem;
+  letter-spacing: 0px;
+  color: #fafafa;
+  font-weight: 600;
+}
+
+p.p-answer{
+  font-size: 16px;
+  letter-spacing: 0px;
+  color: #d4d4d4;
+  line-height: 24px;
 }
 
 /* Footer / Rodapé */
