@@ -1,6 +1,8 @@
+@charset "UTF-8";
 @import url('https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* Global Config */
+
 *{ 
   margin: 0; 
   padding: 0; 
@@ -16,6 +18,26 @@
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
   font-size: 14px ;
   color: white;
+}
+
+div.container{
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  max-width: 96rem;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.section-layout-config{
+  padding: 6rem 0px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body{
+  background-color: #0a0a0a;
 }
 
 /* Header / Cabeçalho */
@@ -34,37 +56,33 @@ nav{
   padding-block: 1rem;
 }
 
-div#nav_box{
+div.nav_box{
   background-color: transparent;
   display: flex;
-  line-height: 24px;
-  position: relative;
-  align-items: center;
+  line-height: 1.5rem;
   justify-content:space-between;
   max-width: 96rem;
   margin: auto;
-  padding: 0px 24px;
- z-index: 50;
+  padding: 0px 1.5rem;
 }
 
-div#logo-header{
+div.logo-header{
   display: inline-flex;
-  line-height: 24px;
+  line-height: 1.5rem;
   min-width: 150px;
   max-width: 100%;
   height: auto;
 }
 
-div#links_nav{
+div.links_nav{
   display: flex;
-  line-height: 24px;
+  line-height: 1.5rem;
   flex-direction: row;
   border: 0 solid;
   gap: 1.5rem;
   align-items: center;
   background-color: transparent;
   border-radius: 0.5rem;
-
   justify-content: flex-end;
   width: 100%;
 }
@@ -75,7 +93,6 @@ div#links_nav{
 }
 
 .btn-contact{
-  
   padding: 5px 10px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   background-color: #505050;
@@ -92,107 +109,83 @@ div#links_nav{
 }
 .links-nav:hover{
   background-color: oklch(26.9% 0 0);
-  transition: all 0.5;
+  transition: all 0.5s;
   border-radius: 0.5rem;
-}
-
-/* Body / Corpo */
-
-body{
-  background-color: #0a0a0a;
 }
 
 /* Hero Section / Seção Hero */
 
-section#home{
-  padding: 96px 0px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-div#home-container{
-  display: flex;
-  justify-content: space-between;
-  gap: 3rem;
-  margin: 0 auto;
-  padding: 0 24px;
-  max-width: 96rem;
-  align-items: center;
-}
-
-img#logo-name{
-  line-height: 24px;
-  width: 120px;
+img.logo-name{
+  line-height: 1.5rem;
+  width: 7.5rem;
   height: auto;
   align-items: flex-start;
 }
 
-div#home-left{
+div.hero-container{
+  align-items: center;
+  flex-direction: row;
+}
+
+div.hero-left{
   display: flex;
   flex-direction: column;
   gap: 2rem;
 }
-div#home-texts{
+
+div.hero-texts{
   align-items: flex-start;
   gap: 1.5rem;
   flex-direction: column;
   margin: 0;
-  max-width: 712px;
+  max-width: 44.5rem;
   display: flex;
 }
 
-p#home-subtitle{
+p.hero-subtitle{
   color: #d4d4d4;
-  font-size: 18px;
+  font-size: 1.125rem;
   align-items: center;
-  line-height: 28px;
+  line-height: 1.75rem;
 }
 
-div#anchor-buttons{
+div.anchor-buttons{
   display: flex;
   flex-direction: row;
   justify-content: flex-start;
   width: 100%;
   align-items: center;
-  line-height: 24px;
+  line-height: 1.5rem;
   margin-left: 0rem;
   gap: 1.5rem;
 }
 
-div#anchor-buttons .btn-contact{
-  margin-left: 0;
-}
-
-#home-h1{
+.hero-h1{
   color: #fafafa;
-  font-size: 48px;
+  font-size: 3rem;
   text-align: left;
   line-height: 1;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.031rem;
   font-weight: 500;
 }
 
-a#view-projects{
+a.view-projects{
   background-color: transparent;
   border-radius: 0.5rem;
-  padding: 8px 16px;
+  padding: 0.5rem 1rem;
 }
 
-a#view-projects:hover{
+a.view-projects:hover{
   background-color: oklch(26.9% 0 0);
   transition: all 0.5s;
 }
-#home-img{
+.hero-img{
   width: 100%;
-  max-width: 712px; 
+  max-width: 44.5rem; 
   height: auto;
 }
 
 /* Projects Section / Seção de Projetos */
-
-section#projects{
-  padding: 96px 0px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
 
 div.projects-header{
   text-align: center;
@@ -204,23 +197,23 @@ div.projects-header{
 }
 p.p-portifolio-header{
   color: #d4d4d4;
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1rem;
   letter-spacing: 3px;
   margin-block: 0px;
 }
 
 h2.h2-projects{
-  font-size: 36px;
-  line-height: 40px;
-  letter-spacing: -0.4px;
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  letter-spacing: -0.025px;
   color: #fafafa;
   font-weight: 500;
 }
 
 p.p-header-subtitle{
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1rem;
+  line-height: 1.5rem;
   letter-spacing: 0px;
   color: #d4d4d4;
   font-weight: 400;
@@ -260,28 +253,26 @@ img.main-project-img{
   height: 100%;
   display: block;
   width: 100%;
-  max-width: 736px;
+  max-width: 46rem;
   object-fit: cover;
   flex: 1;
 }
 
 img.secondary-project-img{
-  height: 100%;
   display: block;
   width: 100%;
-  max-width: 736px;
-  max-height: 320px;
+  max-width: 46rem;
+  max-height: 20rem;
   height: 100%;
   object-fit: cover;
   flex: 1;
 }
 
 img.third-project-img{
-  height: 100%;
   display: block;
   width: 100%;
-  max-width: 736px;
-  max-height: 340px;
+  max-width: 46rem;
+  max-height: 21.25rem;
   height: 100%;
   flex: 1;
   object-fit: cover;
@@ -289,122 +280,91 @@ img.third-project-img{
 
 
 h3.project-h3{
-  font-size: 18px;
-  line-height: 28px;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
   letter-spacing: 0px;
   color: #fafafa;
   font-weight:600;
 }
 
 p.project-p{
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1rem;
+  line-height: 1.5rem;
   letter-spacing: 0px;
   color: #d4d4d4;
 }
 
 /* About me Section / Seção sobre mim */
 
-section#about-me{
-  padding: 96px 0px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-div#about-me-container{
-  display: flex;
-  justify-content: space-between;
-  gap: 3rem;
-  margin: 0 auto;
-  padding: 0 24px;
-  max-width: 1536px;
-  align-items: center;
-}
-
-div#about-me-img{
-  width: 100%;
-  max-width: 712px; 
-  height: auto;
-}
-
-div#about-me-texts{
+div.about-me-texts{
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  max-width: 712px;
+  max-width: 44.5rem;
   width: 100%;
-  gap: 1.25rem;
+  gap: 1.75rem;
 }
 
 p.about-text-p{
   color: #d4d4d4;
-  font-size: 12px;
+  font-size: 0.75rem;
   letter-spacing: 3px;
-  line-height: 16px;
+  line-height: 1rem;
 }
 
 h2.about-me-h2{
   color: #fafafa;
   font-size: 2.25rem;
-  line-height: 40px;
-  letter-spacing: -0.4px;
+  line-height: 2.5rem;
+  letter-spacing: -0.025px;
   font-weight: 500;
 }
 
 p.about-me-subtitle{
   color: #d4d4d4;
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1rem;
+  line-height: 1.5rem;
   letter-spacing: 0px;
 }
 
 /* Contact Section / Seção de Contato */
 
-section#contact-me{
-  padding: 96px 0px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-}
-div#contact-me-container{
-    display: flex;
-    justify-content: space-between;
-    gap: 3rem;
-    margin: 0 auto;
-    padding: 0 24px;
-    max-width: 1536px;
-    align-items: flex-start;
+div.contact-container{
+  flex-direction: row;
 }
 
-div#contact-texts{
+div.contact-texts{
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  max-width: 671px;
+  max-width: 41.938rem;
   width: 100%;
 }
-div#contact-me-text{
+div.contact-me-text{
   color: #d4d4d4;
-  font-size: 12px;
+  font-size: 0.75rem;
   letter-spacing: 3px;
-  line-height: 16px;
+  line-height: 1rem;
 }
 
-#h2-contact{
+h2.h2-contact{
   color: #fafafa;
   font-size: 2.25rem;
-  line-height: 40px;
-  letter-spacing: -0.4px;
+  line-height: 2.5rem;
+  letter-spacing: 0.025rem;
   font-weight: 500;
 }
 
-div#contact-links{
+div.contact-links{
   width: 100%;
   background-color: #151515;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 48px;
+  padding: 3rem;
   border-radius: 1rem;
-  max-width: 769px;
+  max-width: 48.063rem;
 }
 
-div#nav-contact-links{
+div.nav-contact-links{
   gap:3rem;
   display: flex;
   flex-direction: column;
@@ -414,28 +374,28 @@ a.contacts-anchors{
   grid-template-columns: auto 1fr;
   column-gap: 1.5rem;
   row-gap: 0.25rem;
-  max-width: 293px;
+  max-width: 18.313rem;
 }
 
 h3.h3-contact-links{
   color: #fafafa;
   font-weight: 600;
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1rem;
+  line-height: 1.5rem;
 }
 
-p#contact-subtitle{
+p.contact-subtitle{
   color: #d4d4d4;
   text-align: left;
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1rem;
+  line-height: 1.5rem;
 }
 
 span.span-contact-links{
   color: #d4d4d4;
   text-decoration: underline;
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 1rem;
+  line-height: 1.5rem;
   grid-column: 2;
 }
 
@@ -443,39 +403,14 @@ span.span-contact-links:hover{
   color: #e5e5e5;
 }
 
-svg#phone-icon{
+svg.svg-icon{
   color: #fafafa;
 }
-
-svg#mail-icon{
-  color: #fafafa;
-}
-
-svg#pin-icon{
-  color: #fafafa;
-}
-
 /* FAQ Section / Seção FAQ */
-
-section#faq{
-  padding: 96px 0px;
-}
-
-div.container{
-  display: flex;
-  justify-content: space-between;
-  gap: 3rem;
-  margin: 0 auto;
-  padding: 0 24px;
-  max-width: 1536px;
-  align-items: flex-start;
-  flex-direction: column;
-}
 
 div.faq-header{
   flex-direction: row;
   display: flex;
-  max-width: 1488px;
   width: 100%;
   align-items: flex-end;
   justify-content: space-between;
@@ -484,7 +419,7 @@ div.faq-header{
 div.faq-h2-div{
   flex-direction: column;
   display: flex;
-  max-width: 576px;
+  max-width: 36rem;
   height: auto;
   gap: 1.25rem;
   width: 100%;
@@ -493,14 +428,14 @@ div.faq-h2-div{
 
 h2.h2-faq{
   color: #fafafa;
-  font-size: 36px;
+  font-size: 2.25rem;
   line-height: 2.25rem;
   letter-spacing: -0.4px;
   font-weight: 500;
 }
 
 p.p-faq-header{
-  font-size: 16px;
+  font-size: 1rem;
   line-height: normal;
   letter-spacing: 0px;
   color: #d4d4d4;
@@ -508,7 +443,7 @@ p.p-faq-header{
 
 div.faq-content{
   display: grid;
-  max-width: 1488px;
+  max-width: 93rem;
   width: 100%;
   column-gap: 1.25rem;
   row-gap: 1.25rem;
@@ -516,12 +451,12 @@ div.faq-content{
 
 }
 div.question-answer{
-  max-width: 732px;
+  max-width: 45.75rem;
   width: 100%;
   gap: 0.25rem;
 }
 h3.h3-question{
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 3rem;
   letter-spacing: 0px;
   color: #fafafa;
@@ -529,10 +464,10 @@ h3.h3-question{
 }
 
 p.p-answer{
-  font-size: 16px;
+  font-size: 1rem;
   letter-spacing: 0px;
   color: #d4d4d4;
-  line-height: 24px;
+  line-height: 1.5rem;
 }
 
 /* Footer / Rodapé */
@@ -541,73 +476,80 @@ footer{
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-div#footer-container{
-  display: flex;
-  flex-direction: column;
-  line-height: 24px;
-  position: relative;
-  justify-content:space-between;
-  max-width: 1530px;
-  margin: 0 auto;
-  padding: 96px 24px;
-  
+div.footer-container{
+  padding-block: 6rem ;
+  max-width: 96rem;
+  gap:4rem;
 }
 
-div#footerimg{
+div.footerimg{
   display: inline-flex;
-  line-height: 24px;
-  min-width: 150px;
+  line-height: 1.5rem;
+  min-width: 9.375rem;
   max-width: 100%;
   height: auto;
+  max-height: 2rem;
 }
 
 .footer-Logo{
-  height: 30px;
-  width: auto;
+  height: 1.875rem;
 }
 
 .footer-links{
   gap: 1.5rem;
-}
-
-.footer-links:hover{
-  color: white;
-}
-div#footer-links{
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   width: 100%;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 0px 0px 70px 0px;
+  padding-bottom: 4.375rem;
   align-items: center;
 }
 
-div#footer-nav-links{
+.footer-nav{
+  color: #d4d4d4;
+  gap:2rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  letter-spacing: 0px;
+}
+
+.footer-nav:hover{
+  color: white;
+}
+
+div.footer-nav-links{
   display: flex;
   gap:2rem;
 }
 
-div#footer-social-icons{
+div.footer-social-icons{
   display: flex; 
-  gap: 1rem; 
+  gap: 1.5rem; 
   justify-self: end;
   color: #ffffff;
 }
 
-div#footer-social-icons a{
+div.footer-social-icons a{
   color: #ffffff;
   display: inline-flex;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
-div#footer-social-icons a:hover{
+div.footer-social-icons a:hover{
   transform: scale(1.15);
   color: #ffffff;
 }
-div#footer-bottom{
+
+div.footer-bottom{
   display: flex;
-  max-width: 1530px;
-  position: relative;
+  max-width: 96rem;
   justify-content:space-between;
-  padding-top: 70px;
+  width: 100%;
+}
+
+p.copyright-p{
+  color:#d4d4d4;
+  font-size: 1rem;
+  letter-spacing: 0px;
+  line-height: 1.5rem;
 }
