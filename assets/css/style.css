@@ -120,23 +120,9 @@ img.logo-header{
   transition: all 150ms cubic-bezier(0.4, 0, 0.2,1);
 }
 
-.btn-contact:hover{
-  background: linear-gradient(
-    to bottom,
-    oklch(0.708 0 0) 0%,
-    oklch(0.556 0 0) 50%,
-    oklch(0.371 0 0) 100%
-  );
-}
-
 .links-nav{
   border-radius: 0.5rem;
   padding: 4px 8px;
-}
-.links-nav:hover{
-  background-color: oklch(26.9% 0 0);
-  transition: all 0.5s;
-  border-radius: 0.5rem;
 }
 
 button.burguer-button{
@@ -205,10 +191,6 @@ a.view-projects{
   padding: 0.5rem 1rem;
 }
 
-a.view-projects:hover{
-  background-color: oklch(26.9% 0 0);
-  transition: all 0.5s;
-}
 .hero-img{
   width: 100%;
   max-width: 44.5rem; 
@@ -425,10 +407,6 @@ span.span-contact-links{
   grid-column: 2;
 }
 
-span.span-contact-links:hover{
-  color: #e5e5e5;
-}
-
 svg.svg-icon{
   color: #fafafa;
 }
@@ -539,10 +517,6 @@ div.footer-img{
   letter-spacing: 0px;
 }
 
-.footer-nav:hover{
-  color: white;
-}
-
 div.footer-nav-links{
   display: flex;
   gap:2rem;
@@ -559,11 +533,6 @@ div.footer-social-icons a{
   color: #ffffff;
   display: inline-flex;
   transition: transform 0.2s ease, color 0.2s ease;
-}
-
-div.footer-social-icons a:hover{
-  transform: scale(1.15);
-  color: #ffffff;
 }
 
 div.footer-bottom{
@@ -583,6 +552,36 @@ p.copyright-p{
 /* Media Queries */
 
 
+@media (hover: hover) {
+  .btn-contact:hover {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.708 0 0) 0%,
+      oklch(0.556 0 0) 50%,
+      oklch(0.371 0 0) 100%
+    );
+  }
+
+  .links-nav:hover,
+  a.view-projects:hover,
+  button.burguer-button:hover {
+    background-color: oklch(26.9% 0 0);
+  }
+
+  span.span-contact-links:hover {
+    color: #e5e5e5;
+  }
+
+  .footer-nav:hover {
+    color: white;
+  }
+
+  div.footer-social-icons a:hover {
+    transform: scale(1.15);
+    color: #ffffff;
+  }
+}
+
 /* Smartphone Screen */
 
 @media screen and (max-width: 768px){
@@ -601,6 +600,7 @@ p.copyright-p{
     border-radius:3.402rem;
     border: 0 solid;
   }
+
   /* Header / Cabeçalho */
 
   header{
@@ -648,13 +648,6 @@ p.copyright-p{
     text-align: center;
   }
 
-  a.links-nav:hover{
-    background-color: oklch(26.9% 0 0);
-    transition: all 0.5s;
-    border-radius: 0.5rem;
-    width: 100%;
-  }
-
   button.burguer-button{
     display: block;
     background: transparent;
@@ -676,13 +669,6 @@ p.copyright-p{
 
   svg.burguer-x{
     display: none;
-  }
-
-  button.burguer-button:hover{
-    background-color: oklch(26.9% 0 0);
-    transition: all 0.5s;
-    border-radius: 0.5rem;
-    display: inline-block;
   }
 
   /*Hero Section / Seção Hero */
