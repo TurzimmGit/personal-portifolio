@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home |  Artur's Portifolio</title>
+    <title>Home |  Artur's Portfolio</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/favicon.png">
+    <script src="assets/js/script.js" defer></script>
 </head>
 <body>
     <header>
@@ -13,11 +15,21 @@
 
                 <div class='logo-header'>
                     <a href="#">
-                        <img src="assets/img/logo-wordmark(1).png" alt="Logo" class="header-logo">
+                        <picture>
+                            <source srcset="assets/img/logo-avatar.png" media="(width <= 768px)"/>
+                            <img src="assets/img/logo-wordmark(1).png" alt="Logo" class="logo-header">
+                        </picture>
                     </a>
+
+                    <button class="burguer-button">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="burguer-menu"  aria-label="Open menu" id="burguerMainIcon"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg>
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="burguer-x burguer-menu"  aria-label="Close menu" id="burguerIconX" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+                    
+                    </button>
                 </div>
 
-                <div class="links_nav">
+                <div class="links_nav" id="headerMenu">
                     <a href="#projects" class="secondary-text links-nav">Projects</a>
                     <a href="#about-me" class="secondary-text links-nav" >About me</a>
                     <a href="#faq" class="secondary-text links-nav" >FAQ</a>
@@ -113,7 +125,7 @@
         <section id="about-me" class="section-layout-config">
             <div class="hero-container container">
 
-                <img src="assets/img/home_feature-section.webp" alt="about-me-img" class="hero-img">
+                <img src="assets/img/home_feature-section.webp" alt="about-me-img" class="order-2 hero-img">
 
                 <div class="about-me-texts">
 
@@ -278,9 +290,12 @@
     <footer>
         <div class="footer-container container">
             <div class="footer-links">
-                <div class="footerimg">
+                <div class="footer-img">
                     <a href="#">
-                        <img src="assets/img/logo-wordmark(1).png" alt="Logo" class="footer-Logo">
+                        <picture>
+                            <source srcset="assets/img/logo-avatar.png" media="(width <= 768px)"/>
+                            <img src="assets/img/logo-wordmark(1).png" alt="Logo" class="logo-header">
+                        </picture>
                     </a>
                 </div>
                 <div class="footer-nav-links">
