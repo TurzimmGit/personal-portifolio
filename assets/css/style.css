@@ -297,6 +297,7 @@ nav{
   border-radius: 0.625rem;
   border-width: 1px;
   height: 100%;
+  overflow: hidden;
 }
 
 .main-project-anchor{
@@ -439,6 +440,10 @@ nav{
   font-weight: 600;
   font-size: 1rem;
   line-height: 1.5rem;
+}
+
+.contact-h3-linkedin{
+  text-decoration: none;
 }
 
 .contact-subtitle{
@@ -608,10 +613,7 @@ nav{
     background-color: var(--hover-highlight-1);
   }
 
-  .span-contact-links:hover {
-    color: var(--main-text);
-  }
-
+  .span-contact-links:hover,
   .footer-nav:hover {
     color: var(--main-text);
   }
